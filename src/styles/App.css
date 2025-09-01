@@ -1,0 +1,7 @@
+body {
+  background-image: url('/fit.png');  /* put your image in public folder */
+  background-size: cover;      /* make it cover whole screen */
+  background-position: center; /* center the image */
+  background-repeat: no-repeat; /* avoid repeating */
+  min-height: 100vh;
+}
